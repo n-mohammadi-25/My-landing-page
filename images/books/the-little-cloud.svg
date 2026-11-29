@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" role="img" aria-label="Cover of The Little Cloud by Jon Avery: a cloud outline with rain">
+<rect width="300" height="450" fill="#efe4d0"/>
+<rect x="20" y="20" width="260" height="410" fill="none" stroke="#8a6b2c" stroke-width="2" opacity="0.8"/>
+<path d="M92 200a38 38 0 0 1 4-74a52 52 0 0 1 100 6a34 34 0 0 1 8 68z" fill="none" stroke="#2b1710" stroke-width="4" stroke-linejoin="round"/><path d="M110 236v14M150 236v22M190 236v14" stroke="#c9a45c" stroke-width="4" stroke-linecap="round"/>
+<text x="150" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="29" font-weight="700" fill="#2b1710">The Little</text>
+<text x="150" y="335" text-anchor="middle" font-family="Georgia, serif" font-size="29" font-weight="700" fill="#2b1710">Cloud</text>
+<rect x="125" y="384" width="50" height="2" fill="#8a6b2c"/>
+<text x="150" y="410" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" letter-spacing="3" fill="#2b1710" opacity="0.9">JON AVERY</text>
+<rect width="12" height="450" fill="#000" opacity="0.2"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" role="img" aria-label="Cover of Pip and the Paper Boat by Maya Cole: a paper boat on waves">
+<rect width="300" height="450" fill="#9db59a"/>
+<rect x="20" y="20" width="260" height="410" fill="none" stroke="#22301f" stroke-width="2" opacity="0.8"/>
+<path d="M70 180h160l-30 36h-100z" fill="#f4ead8"/><path d="M150 80v100h-62z" fill="#f4ead8"/><path d="M150 80v100h50z" fill="#22301f" opacity="0.35"/><path d="M60 240q22-14 45 0t45 0 45 0 45 0" fill="none" stroke="#22301f" stroke-width="3" stroke-linecap="round"/>
+<text x="150" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="29" font-weight="700" fill="#22301f">Pip and the</text>
+<text x="150" y="335" text-anchor="middle" font-family="Georgia, serif" font-size="29" font-weight="700" fill="#22301f">Paper Boat</text>
+<rect x="125" y="384" width="50" height="2" fill="#22301f"/>
+<text x="150" y="410" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" letter-spacing="3" fill="#22301f" opacity="0.9">MAYA COLE</text>
+<rect width="12" height="450" fill="#000" opacity="0.2"/>
+</svg>

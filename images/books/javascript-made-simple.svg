@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" role="img" aria-label="Cover of JavaScript Made Simple by Ravi Shah: curly braces">
+<rect width="300" height="450" fill="#d9b44f"/>
+<rect x="20" y="20" width="260" height="410" fill="none" stroke="#c9a45c" stroke-width="2" opacity="0.8"/>
+<text x="150" y="215" text-anchor="middle" font-family="Georgia, serif" font-size="130" fill="#2b1710">{ }</text>
+<text x="150" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="29" font-weight="700" fill="#2b1710">JavaScript</text>
+<text x="150" y="335" text-anchor="middle" font-family="Georgia, serif" font-size="29" font-weight="700" fill="#2b1710">Made Simple</text>
+<rect x="125" y="384" width="50" height="2" fill="#c9a45c"/>
+<text x="150" y="410" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" letter-spacing="3" fill="#2b1710" opacity="0.9">RAVI SHAH</text>
+<rect width="12" height="450" fill="#000" opacity="0.2"/>
+</svg>

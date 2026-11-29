@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hazel &amp; Ink is a friendly online bookstore. Browse fiction, mystery, science, technology and kids books.">
+    <title>Hazel &amp; Ink Books</title>
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header id="header">
+        <a class="brand" href="#hero">
+            <img src="images/logo.svg" alt="Hazel and Ink logo" width="44" height="44">
+            <span>Hazel &amp; Ink</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-controls="main-navigation" aria-expanded="false">Menu</button>
+        <nav id="main-navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#books">Books</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <h1>Books worth staying up for.</h1>
+                    <p>Hand-picked stories, big ideas and bedtime favorites. Pick a shelf, open a page and start reading today.</p>
+                    <div class="hero-buttons">
+                        <a class="button button-gold" href="#books">Browse all books</a>
+                        <a class="button button-outline-light" href="#categories">See categories</a>
+                    </div>
+                </div>
+                <img src="images/hero.svg" alt="Three book covers fanned out side by side">
+            </div>
+        </section>
+
+        <section id="categories">
+            <div class="container">
+                <h2>Shop by category</h2>
+                <p class="section-text">Every reader has a favorite shelf. Choose yours.</p>
+                <div class="category-grid">
+                    <a class="category-card" href="#books">
+                        <h3>Fiction</h3>
+                        <p>Stories to get lost in.</p>
+                        <span>Browse &rarr;</span>
+                    </a>
+                    <a class="category-card" href="#books">
+                        <h3>Mystery</h3>
+                        <p>Clues, secrets and twists.</p>
+                        <span>Browse &rarr;</span>
+                    </a>
+                    <a class="category-card" href="#books">
+                        <h3>Science</h3>
+                        <p>Understand the world.</p>
+                        <span>Browse &rarr;</span>
+                    </a>
+                    <a class="category-card" href="#books">
+                        <h3>Technology</h3>
+                        <p>Learn to build and code.</p>
+                        <span>Browse &rarr;</span>
+                    </a>
+                    <a class="category-card" href="#books">
+                        <h3>Kids</h3>
+                        <p>Fun pages for small readers.</p>
+                        <span>Browse &rarr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="books">
+            <div class="container">
+                <h2>Our books</h2>
+                <p class="section-text">Choose a category, then press Details on any book.</p>
+                <div class="filters">
+                    <button class="filter-button active" type="button">All</button>
+                    <button class="filter-button" type="button">Fiction</button>
+                    <button class="filter-button" type="button">Mystery</button>
+                    <button class="filter-button" type="button">Science</button>
+                    <button class="filter-button" type="button">Technology</button>
+                    <button class="filter-button" type="button">Kids</button>
+                </div>
+                <div id="book-grid" class="book-grid"></div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container about-grid">
+                <div>
+                    <h2>A bookstore that loves readers</h2>
+                    <p>Hazel &amp; Ink started as a small shelf and a big idea: everyone deserves a good book. We pick every title by hand, so you spend less time searching and more time reading.</p>
+                    <p>Come for a story, stay for the coffee-scented pages and the people who care about them.</p>
+                </div>
+                <div class="feature-list">
+                    <article class="feature-card">
+                        <h3>Hand-picked shelves</h3>
+                        <p>Each book is chosen by our team.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Fast delivery</h3>
+                        <p>Your order is sent in two days.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Easy returns</h3>
+                        <p>Send it back within 30 days.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2>Contact us</h2>
+                <p class="section-text">Looking for a special title? Send us a message and we will help.</p>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Visit the shop</h3>
+                        <p>12 Library Lane, Booktown</p>
+                        <h3>Opening hours</h3>
+                        <p>Every day, 9:00 AM to 8:00 PM</p>
+                        <h3>Write or call</h3>
+                        <p>hello@hazelandink.example</p>
+                        <p>+1 555 0123</p>
+                    </div>
+                    <div class="form-card">
+                        <form id="contact-form" novalidate>
+                            <label for="name">Your name</label>
+                            <input id="name" name="name" type="text" required minlength="2" aria-describedby="name-error">
+                            <p id="name-error" class="error" aria-live="polite"></p>
+
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" required aria-describedby="email-error">
+                            <p id="email-error" class="error" aria-live="polite"></p>
+
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required minlength="10" aria-describedby="message-error"></textarea>
+                            <p id="message-error" class="error" aria-live="polite"></p>
+
+                            <button class="button" type="submit">Send message</button>
+                        </form>
+                        <p class="success" hidden>Thank you! We will reply soon.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-row">
+            <p>&copy; 2026 Hazel &amp; Ink Books. All rights reserved.</p>
+            <a href="#header">Back to top</a>
+        </div>
+    </footer>
+
+    <dialog id="book-modal">
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close">&times;</button>
+        <img id="modal-image" src="" alt="">
+        <h2 id="modal-title"></h2>
+        <p id="modal-author"></p>
+        <p id="modal-category"></p>
+        <p id="modal-description"></p>
+        <p id="modal-price" class="price"></p>
+    </dialog>
+</body>
+</html>

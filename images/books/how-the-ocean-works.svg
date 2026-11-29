@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" role="img" aria-label="Cover of How the Ocean Works by Dr. Mira Lane: lines of waves">
+<rect width="300" height="450" fill="#3f6580"/>
+<rect x="20" y="20" width="260" height="410" fill="none" stroke="#c9a45c" stroke-width="2" opacity="0.8"/>
+<path d="M50 110q25-22 50 0t50 0 50 0 50 0M50 150q25-22 50 0t50 0 50 0 50 0M50 190q25-22 50 0t50 0 50 0 50 0M50 230q25-22 50 0t50 0 50 0 50 0" fill="none" stroke="#f4ead8" stroke-width="3" stroke-linecap="round"/><circle cx="212" cy="76" r="10" fill="#c9a45c"/>
+<text x="150" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="29" font-weight="700" fill="#f4ead8">How the</text>
+<text x="150" y="335" text-anchor="middle" font-family="Georgia, serif" font-size="29" font-weight="700" fill="#f4ead8">Ocean Works</text>
+<rect x="125" y="384" width="50" height="2" fill="#c9a45c"/>
+<text x="150" y="410" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" letter-spacing="3" fill="#f4ead8" opacity="0.9">DR. MIRA LANE</text>
+<rect width="12" height="450" fill="#000" opacity="0.2"/>
+</svg>

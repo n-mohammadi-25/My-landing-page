@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" role="img" aria-label="Cover of A Summer of Small Things by Noah Bell: a warm sun">
+<rect width="300" height="450" fill="#a8553a"/>
+<rect x="20" y="20" width="260" height="410" fill="none" stroke="#c9a45c" stroke-width="2" opacity="0.8"/>
+<circle cx="150" cy="140" r="62" fill="#f4ead8"/><circle cx="150" cy="140" r="82" fill="none" stroke="#c9a45c" stroke-width="2"/><circle cx="150" cy="140" r="42" fill="#a8553a" opacity="0.35"/>
+<text x="150" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="29" font-weight="700" fill="#f4ead8">A Summer of</text>
+<text x="150" y="335" text-anchor="middle" font-family="Georgia, serif" font-size="29" font-weight="700" fill="#f4ead8">Small Things</text>
+<rect x="125" y="384" width="50" height="2" fill="#c9a45c"/>
+<text x="150" y="410" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" letter-spacing="3" fill="#f4ead8" opacity="0.9">NOAH BELL</text>
+<rect width="12" height="450" fill="#000" opacity="0.2"/>
+</svg>
