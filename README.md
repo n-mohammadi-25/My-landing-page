@@ -2,7 +2,7 @@
 
 This is my landing page for Assignment #1. It is a website for an online bookstore.
 
-Live website: https://n-mohammadi-25.github.io/REPO-NAME/
+Live website: https://n-mohammadi-25.github.io/My-landing-page/
 
 I used HTML, CSS and JavaScript.
 
